@@ -17,8 +17,23 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+```
+import numpy as np
+data = {
+    'name': ['Anastasia', 'Dima', 'Katherine', 'James', 'Emily', 
+             'Michael', 'Matthew', 'Laura', 'Kevin', 'Jonas'],
+    'score': [12.5, 9, 16.5, np.nan, 9, 20, 14.5, np.nan, 8, 19],
+    'attempts': [1, 3, 2, 3, 2, 3, 1, 1, 2, 1],
+    'qualify': ['yes', 'no', 'yes', 'no', 'no', 
+                'yes', 'yes', 'no', 'no', 'yes']
+}
+labels = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j']
+df = pd.DataFrame(data, index=labels)
+print(df)
+```
 
 ## Output
+<img width="933" height="407" alt="WhatsApp Image 2026-12-19 at 19 46 28" src="https://github.com/user-attachments/assets/724d60eb-189a-4135-a5e5-6eab93f85a7e" />
 
 ## Result
+The output is verified successfully
