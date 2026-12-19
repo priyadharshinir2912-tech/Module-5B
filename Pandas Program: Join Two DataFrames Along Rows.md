@@ -17,9 +17,21 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 ---
 
 ## 💻 Program
-
-Add code here
+```
+a=pd.DataFrame(eval(input()))
+b=pd.DataFrame(eval(input()))
+print("Original DataFrames:")
+print(a)
+print("-------------------------------------")
+print(b)
+print()
+print("Join the said two dataframes along columns:")
+c=pd.concat([a,b],axis=1)
+print(c)
+```
 
 ## Output
+<img width="908" height="658" alt="WhatsApp Image 2026-12-19 at 19 48 24" src="https://github.com/user-attachments/assets/619b6479-4273-4761-8b70-5ddf2789e065" />
 
 ## Result
+The program is verified successfully
